@@ -17,8 +17,3 @@ Allows you to choose for each issue status whether or not to display it. Choices
 ### Add Button
 
 Allows you to position and add a new issue.
-
-## Further Development Ideas
-
-- Capture spatial/geographic relationship of maps to each other.
-- When placing an issue, use the location of the device to estimate the desired position.
