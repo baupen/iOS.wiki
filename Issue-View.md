@@ -25,7 +25,3 @@ Displays the current status of the issue in detail, i.e. what happened and who c
 ### Actions
 
 If the issue hasn't been registered yet, shows a button to delete the issue. Otherwise, displays a description of actions the user can take to change the status, as well as buttons to enact those changes.
-
-## Further Development Ideas
-
-- Synchronize the description suggestions with the server. (They're currently only stored locally.)
