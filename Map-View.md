@@ -4,11 +4,11 @@ Gives you an overview over the open issues in a map and allows you to edit them 
 
 ### Main View
 
-Shows the map PDF (zoomable/scrollable), displaying issues and sectors on top. You can tap issues to edit them, and the sectors enable easier navigation and nicer visual structure.
+Shows the map PDF (zoomable/scrollable), displaying issues and sectors on top. You can tap issues to edit them (in the [[Issue View]]), and the sectors enable easier navigation and nicer visual structure.
 
 ### Issue List
 
-Shows a list of the issues, allowing for a non-location-based overview, as well as being the only place you can find unplaced issues. Tapping a cell expands it, displaying more information on the issue. Additionally provides a way to add an issue without map placement.
+Shows a list of the issues, allowing for a non-location-based overview, as well as being the only place you can find unplaced issues. Tapping a cell expands it, displaying more information on the issue, as well as buttons to view it on the map (if placed) and to view its details in the [[Issue View]]. Additionally provides a way to add an issue without map placement.
 
 ### Filter
 
